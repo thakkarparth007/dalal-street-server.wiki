@@ -42,3 +42,7 @@ T2 map.Lock
 
 <nothing matters now>
 ```
+
+Also to be noted: we tried restarting the server hoping that The Deadlock would go away, but on restarting the server, the code would read unfinished transactions and try to execute them, and The Deadlock would happen again.
+
+The fix was simply to unlock the user map as soon as the user has been read from it, not wait for the user's lock to be acquired before releasing the map's lock.
