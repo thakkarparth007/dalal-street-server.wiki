@@ -1,4 +1,4 @@
-Turns out someone wanted to know exactly what happened in The Deadlock, so I thought of writing it down for future references.
+Turns out someone wanted to know exactly what led to The Deadlock, so I thought of writing it down for future references.
 
 The tale of The Legendary Deadlock:
 
